@@ -1,0 +1,59 @@
+{
+
+    "perms": {
+        "noperms": "You do not have permissions"
+    },
+
+    "GiveawayMSG": {
+        "Time": "Time Remaining **{duration}**",
+        "inviteToParticipate": "React with 🎉 to join the giveaway",
+        "winMessage": "Congrats {winners}, you have won {prize}",
+        "embedFooter": "Giveaway Time!",
+        "noWinner": "Could not determine a winner",
+        "hostedBy": "Hosted by {user}",
+        "winners": "winners",
+        "endedAt": "Ends at",
+        "NoChannel": "Please specify a channel!",
+        "NoTime": "Please enter a valid duration",
+        "NoWinners": "Plase specify an amount of winners",
+        "NoPrize": "Please specify a prize to win",
+        "embedstart": "🎉🎉 Giveaway 🎉🎉",
+        "embedend": "🎉🎉 Giveaway Ended 🎉🎉"
+    },
+
+    "GiveawayEnd": {
+        "NoGiveaway": "**Giveaway is not found**",
+        "NoID": "**Please specofy a message ID**",
+        "Error": "An error has occured **in Console**"
+    },
+
+    "GiveawayReroll": {
+        "NoID": "Please specify a message id",
+        "NoGiveaway": "Couldn't find the giveaway.",
+        "Rerolled": "Giveaway Rerolled"
+    },
+    "Embeds": {
+        "Error": "An error occured",
+        "Success": "Success"
+    },
+    "reactionroles": {
+        "Channel": "You must provide a channel",
+        "id": "You must provide a ID",
+        "role": "You must provide roles",
+        "emoji": "You must provide a emoji",
+        "NoEmoji": "Currently, i do not support that emoji at the moment please try again later.",
+        "roleae": "This Reaction roles is alreay exist",
+        "emojivalid": "Please provide a valid emoji"
+    },
+
+    "Memes": {
+        "failed": "[Click here if the image failed to load.]"
+    },
+    "Suggestion": {
+        "Approved": "Suggestion | Approved",
+        "Denied": "Suggestion | Denied",
+        "Footer": "This suggestion has been",
+        "NoChannel": "there is no channel with name - #suggestions",
+        "NoAdminChannel": "there is no channel with name - #suggestions-admin in the staff server"
+    }
+}

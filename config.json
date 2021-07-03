@@ -1,0 +1,58 @@
+{
+  "everyoneMention": true,
+  "hostedBy": true,
+  "suggestionsChannel": "suggestions",
+  "server": "652342115803856896",
+  "welcomeChannel": "welcome",
+  "welcome": {
+    "color": "#1b2b41",
+    "title": "Welcome!",
+    "message": ":wave: Welcome to the Azurite Discord, <user>!",
+    "footer": "Azurite"
+  },
+  "giveaway": {
+    "color": "#1b2b41",
+    "reaction": "🎉",
+    "maxWinners": 20,
+    "allowedRoles": ["Owner", "»Head Staff"],
+
+    "exemptPermissions": [],
+
+    "fail": {
+      "color": "RED",
+      "title": "❌ Error",
+      "noTime": "You took too long to answer",
+      "invalidWinners": "Maximum possible winners you can set is 20",
+
+      "start": {
+        "noArgs": "Please execute **;gstart <time> <winners>w <prize>**"
+      },
+      "reroll": {
+        "noArgs": "Please execute **;greroll <messageID>**"
+      }
+    },
+
+    "success": {
+      "color": "GREEN",
+      "title": "Success!",
+      "reroll": "Giveaway rerolled!",
+      "end": "Giveaway ended!"
+    }
+
+  },
+  "suggestion": {
+    "fail": {
+      "color": "RED",
+      "title": "❌ Error",
+      "noArgs": "Please execute **-suggest <suggestion>**",
+      "noChannel": "I couldn't find the suggestions channel, please contact an admin to fix this!"
+    },
+    "success": {
+      "color": "GREEN",
+      "title": "New Suggestion:",
+      "footer": "Suggested by: <userTag>",
+      "message": "Thanks for your suggestion!"
+    }
+  }
+}
+

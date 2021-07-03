@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="72088669-9e4d-4a91-98d3-872937dea58e" name="Default Changelist" comment="">
+      <change afterPath="$PROJECT_DIR$/commands/administrator/poll.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/commands/general/cool.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/commands/general/deep.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/commands/general/gay.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/commands/general/howthiccis.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/commands/general/8ball.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/general/8ball.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/commands/general/botinfo.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/general/botinfo.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/commands/general/dev.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/general/dev.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/commands/general/help.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/general/help.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/commands/general/information.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/general/information.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/commands/general/leaderboard.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/general/leaderboard.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/commands/general/profile.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/general/profile.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/commands/general/rank.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/general/rank.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/commands/general/search.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/general/search.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/commands/general/server.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/general/server.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/commands/general/serverinfo.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/general/serverinfo.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/commands/general/test.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/general/test.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/commands/giveaway/gcreate.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/giveaway/gcreate.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/commands/moderation/ban.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/moderation/ban.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/commands/moderation/kick.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/moderation/kick.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/commands/moderation/mute.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/moderation/mute.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/commands/moderation/purge.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/moderation/purge.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/commands/moderation/report.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/moderation/report.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/commands/moderation/warn.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/moderation/warn.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/config.js" beforeDir="false" afterPath="$PROJECT_DIR$/config.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/config.json" beforeDir="false" afterPath="$PROJECT_DIR$/config.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/events/message.js" beforeDir="false" afterPath="$PROJECT_DIR$/events/message.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/events/ready.js" beforeDir="false" afterPath="$PROJECT_DIR$/events/ready.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/server.js" beforeDir="false" afterPath="$PROJECT_DIR$/server.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/settings.json" beforeDir="false" afterPath="$PROJECT_DIR$/settings.json" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="JavaScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectId" id="1tN9VAoFl41IoTtHsYIDK622uPF" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="node.js.detected.package.eslint" value="true" />
+    <property name="node.js.detected.package.tslint" value="true" />
+    <property name="node.js.selected.package.eslint" value="(autodetect)" />
+    <property name="node.js.selected.package.tslint" value="(autodetect)" />
+    <property name="vue.rearranger.settings.migration" value="true" />
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="72088669-9e4d-4a91-98d3-872937dea58e" name="Default Changelist" comment="" />
+      <created>1622598701954</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1622598701954</updated>
+      <workItem from="1622598703640" duration="4501000" />
+      <workItem from="1622851524871" duration="5558000" />
+      <workItem from="1622894397402" duration="1197000" />
+      <workItem from="1622923085264" duration="596000" />
+      <workItem from="1623019964818" duration="1491000" />
+      <workItem from="1623116123086" duration="1197000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="oldMeFiltersMigrated" value="true" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="javascript">
+          <url>file://$PROJECT_DIR$/commands/general/cool.js</url>
+          <line>16</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
