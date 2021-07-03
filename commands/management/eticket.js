@@ -6,7 +6,7 @@ const { writeFileSync } = require("fs");
 
 module.exports.run = async(client, message, args) => {
     if (!message.member.hasPermission('MANAGE_MESSAGES')) return bot.error(message, `You do not have permission`);
-    message.channel.send(new MessageEmbed().setColor("RED").setTitle("Azurite Tickets").setDescription("🎫 = Support").setTimestamp().setFooter("AzuriteNetwork Support System")).then(async m => {
+    message.channel.send(new MessageEmbed().setColor("RED").setTitle("MineRIP Tickets").setDescription("🎫 = Support").setTimestamp().setFooter("MineRIP Support System")).then(async m => {
         await m.react("🎫");
 
         settings.TicketsConfig.TicketChannel = [m.channel.id, m.id];
