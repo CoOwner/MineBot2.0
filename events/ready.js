@@ -1,8 +1,11 @@
 module.exports = (client) => {
   console.log(`This is: ${client.user.tag}`);
    let statuses = [
-        "azurite.cc",
-        "AzuriteNetwork",
+        "mine.rip",
+        "hyzeria.net",
+        "MineRIP Network",
+        "Hyzeria Network",
+        "Watching for tickets",
         ";help"
     ]
 

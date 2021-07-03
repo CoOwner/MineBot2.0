@@ -1,23 +1,23 @@
  const Discord = require("discord.js")
 const { stripIndents } = require("common-tags");
 module.exports.run = async (client, message, args) => {
-  const channel = client.channels.cache.get('850873908126154780');
+  const channel = client.channels.cache.get('839327138691416126');
   const member = message.mentions.members.first() || message.guild.members.cache.get(args[0]);
   const reason = args.slice(1).join("  ")
   if(!member) {
-    return message.channel.send("<:error:838890846085447681> Please mention a user to ban. \n **TIP:** Want to ban someone without mentioning them? \n Copy there id (`Must have developer mode on`) and use that instead mentions.")
+    return message.channel.send(":x: Please mention a user to ban. \n **TIP:** Want to ban someone without mentioning them? \n Copy there id (`Must have developer mode on`) and use that instead mentions.")
   }
   if(!reason) {
-    return message.channel.send("<:error:838890846085447681>> Please enter a reason to ban this user.")
+    return message.channel.send(":x: Please enter a reason to ban this user.")
   }
         if (member.id === message.author.id) {
-        return message.reply("<:error:838890846085447681> You can't ban yourself.")
+        return message.reply(":x: You can't ban yourself.")
     }
   if(!member.bannable) {
-    return message.channel.send("<:error:838890846085447681> You cannot ban this user.")
+    return message.channel.send(":x: You cannot ban this user.")
   }
-  message.author.send(`<:checkmark:838891695931523122> You banned ${member} for \`${reason}\``)
-  member.send(`You got banned in \`${message.guild.name}\`, for the following reason  \`${reason}\` \n Banned by: \`${message.author.tag}\``)
+  message.author.send(`:checkmark: You banned ${member} for \`${reason}\``)
+  member.send(`:warning: You got banned in \`${message.guild.name}\`, for the following reason  \`${reason}\` \n Banned by: \`${message.author.tag}\``)
   await member.ban(reason)
   const log = new Discord.MessageEmbed()
   .setTitle("ACTION TRIGGERED | MEMBER BANNED")
@@ -28,7 +28,7 @@ module.exports.run = async (client, message, args) => {
   + `• User Banned By : <@${message.author.id}> \n`
   + `• Reason : \`${reason}\``)
   .setTimestamp()
-  .setFooter("Azurite Logs")
+  .setFooter("MineRIP Logs")
   channel.send(log);
 }
 module.exports.help = {

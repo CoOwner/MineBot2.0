@@ -9,18 +9,18 @@ module.exports.run = (client, message, args) => {
         let rMember = message.mentions.members.first() || message.guild.members.get(args[0]);
 
         if (!rMember)
-            return message.reply("<:error:838890846085447681> Couldn't find that person?").then(m => m.delete(5000));
+            return message.reply(":x: Couldn't find that person?").then(m => m.delete(5000));
 
         if (rMember.hasPermission("BAN_MEMBERS") || rMember.user.bot)
-            return message.channel.send("<:error:838890846085447681> Can't report that member").then(m => m.delete(5000));
+            return message.channel.send(":x: Can't report that member").then(m => m.delete(5000));
 
         if (!args[1])
-            return message.channel.send("<:error:838890846085447681> Please provide a reason for the report").then(m => m.delete(5000));
+            return message.channel.send(":x: Please provide a reason for the report").then(m => m.delete(5000));
         
         const channel = message.guild.channels.cache.find(c => c.name === "logs")
             
         if (!channel)
-            return message.channel.send("<:error:838890846085447681> Couldn't find a `#logs` channel").then(m => m.delete(5000));
+            return message.channel.send(":x: Couldn't find a `#logs` channel").then(m => m.delete(5000));
 
         const embed = new Discord.MessageEmbed()
             .setColor("#fcba03")

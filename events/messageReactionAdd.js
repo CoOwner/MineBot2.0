@@ -22,7 +22,7 @@ module.exports = async(bot, reaction, user) => {
             return;
         }
 
-        reaction.message.guild.channels.create(type + `-${user.username}`, { type: "text", permissionOverwrites: [{ id: reaction.message.guild.roles.everyone, deny: ['VIEW_CHANNEL'] }, { id: user.id, allow: ['VIEW_CHANNEL'] }, { id: "850873905051992125", allow: ['VIEW_CHANNEL'] }] }).then(async c => {
+        reaction.message.guild.channels.create(type + `-${user.username}`, { type: "text", permissionOverwrites: [{ id: reaction.message.guild.roles.everyone, deny: ['VIEW_CHANNEL'] }, { id: user.id, allow: ['VIEW_CHANNEL'] }, { id: "839293062793789471", allow: ['VIEW_CHANNEL'] }] }).then(async c => {
             let ticket = await new Ticket({ _id: Types.ObjectId(), type, creator: user.id, channel: c.id }).save();
             c.send(new MessageEmbed().setColor("GREEN").setDescription("Thank you for opening a ticket!\n\nFeel free to discuss whenever you please, and we will be with you as soon as possible.").setThumbnail(user.displayAvatarURL({ dynamic: true })));
             if (type === "apply") {

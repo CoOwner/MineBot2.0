@@ -1,25 +1,25 @@
 const Discord = require('discord.js');
 const { stripIndents } = require("common-tags");
 module.exports.run = async (client, message, args) => {
-    const channel = client.channels.cache.get('850873908126154780');
+    const channel = client.channels.cache.get('839327138691416126');
     const member = message.mentions.members.first() || message.guild.members.cache.get(args[0]);
     const reason = args.slice(1).join("  ")
     if(!member) {
-      return message.channel.send("<:error:838890846085447681> Please mention a user to kick. \n **TIP:** Want to kick someone without mentioning them? \n Copy there id (`Must have developer mode on`) and use that instead mentions.")
+      return message.channel.send(":x: Please mention a user to kick. \n **TIP:** Want to kick someone without mentioning them? \n Copy there id (`Must have developer mode on`) and use that instead mentions.")
     }
     if(!reason) {
-      return message.channel.send("<:error:838890846085447681> Please enter a reason to kick this user.")
+      return message.channel.send(":x: Please enter a reason to kick this user.")
     } 
     if(!member.kickable) {
-        return message.channel.send("<:error:838890846085447681> You cannot ban this user.")
+        return message.channel.send(":x: You cannot ban this user.")
     }
     if(member.id === message.author.id) {
-        return message.channel.send("<:error:838890846085447681> You cannot ban yourself.")
+        return message.channel.send(":x: You cannot ban yourself.")
     }
-    message.author.send(`<:checkmark:838891695931523122> You kicked ${member} for \`${reason}\``)
-    member.send(`You got kicked in \`${message.guild.name}\`, for the following reason \`${reason}\` \n Kicked by: \`${message.author.tag}\``)
+    message.author.send(`:checkmark: You kicked ${member} for \`${reason}\``)
+    member.send(`:warning: You got kicked in \`${message.guild.name}\`, for the following reason \`${reason}\` \n Kicked by: \`${message.author.tag}\``)
     await member.kick(reason).catch(err => {
-        if (err) return message.author.send(`<:error:838890846085447681> Well.... the kick didn't work out. Send this error to Emily: ${err}`)
+        if (err) return message.author.send(`:x: Well.... the kick didn't work out. Send this error to Emily: ${err}`)
     });
     const log = new Discord.MessageEmbed()
     .setTitle("ACTION TRIGGERED | MEMBER KICKED")
@@ -30,7 +30,7 @@ module.exports.run = async (client, message, args) => {
     + `• User Kicked By : <@${message.author.id}> \n`
     + `• Reason : \`${reason}\``)
     .setTimestamp()
-    .setFooter("Azurite Logs")
+    .setFooter("MineRIP Logs")
     channel.send(log);
 
 }

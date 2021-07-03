@@ -2,19 +2,19 @@
   "everyoneMention": true,
   "hostedBy": true,
   "suggestionsChannel": "suggestions",
-  "server": "652342115803856896",
-  "welcomeChannel": "welcome",
+  "server": "815757734590545920",
+  "welcomeChannel": "arrivals",
   "welcome": {
-    "color": "#1b2b41",
-    "title": "Welcome!",
-    "message": ":wave: Welcome to the Azurite Discord, <user>!",
-    "footer": "Azurite"
+    "color": "#ff0000",
+    "title": "",
+    "message": ":wave: Welcome to the MineRIP / Hyzeria Discord, <user>!",
+    "footer": ""
   },
   "giveaway": {
-    "color": "#1b2b41",
+    "color": "#FFD700",
     "reaction": "🎉",
     "maxWinners": 20,
-    "allowedRoles": ["Owner", "»Head Staff"],
+    "allowedRoles": ["Ownership", "Management"],
 
     "exemptPermissions": [],
 
@@ -31,7 +31,6 @@
         "noArgs": "Please execute **;greroll <messageID>**"
       }
     },
-
     "success": {
       "color": "GREEN",
       "title": "Success!",

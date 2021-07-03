@@ -35,14 +35,14 @@ module.exports = async(client, message) => {
         if (!message.guild.me.permissions.has(["SEND_MESSAGES"])) return;
 
         if (cmd.requirements.ownerOnly && !owners.includes(message.author.id))
-            return message.reply("<:error:838890846085447681> Only authorised personnel, can execute this command!");
+            return message.reply(":x: Only authorised personnel, can execute this command!");
 
         if (cmd.requirements.userPerms && !message.member.permissions.has(cmd.requirements.userPerms))
-            return message.reply(`<:error:838890846085447681> You must have the following permissions: ${missingPerms(message.member, cmd.requirements.userPerms)}`);
+            return message.reply(`:x: You must have the following permissions: ${missingPerms(message.member, cmd.requirements.userPerms)}`);
 
 
         if (cmd.requirements.clientPerms && !message.guild.me.permissions.has(cmd.requirements.clientPerms))
-            return message.reply(`<:error:838890846085447681> I'm missing the following permissions: ${missingPerms(message.guild.me, cmd.requirements.clientPerms)}`);
+            return message.reply(`:x: I'm missing the following permissions: ${missingPerms(message.guild.me, cmd.requirements.clientPerms)}`);
 
         if (cmd.limits) {
             const current = client.limits.get(`${command}-${message.author.id}`);

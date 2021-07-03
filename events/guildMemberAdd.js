@@ -8,8 +8,8 @@ module.exports = async(client, message, bot) => {
 
     bot.channels.cache.get(`850873910731604010`).send(new MessageEmbed()
         .setColor(`#1b2b41`)
-        .setTitle(":crossed_swords: Welcome to the Azurite Network.")
-        .setDescription(`Welcome <@${member.id}> to the **Azurite Network**. \n \n **Information** \n \n :globe_with_meridians: **»|** IP: Azurite.cc \n :shopping_cart: **»|** Store: shop.azurite.cc \n :microphone: **»|** TS: ts.azurite.cc \n :bird: **»|** Twitter: twitter.com/AzuriteNetwork`)
+        .setTitle(":crossed_swords: Welcome to the MineRIP Network.")
+        .setDescription(`Welcome <@${member.id}> to the **MineRIP Network**. \n \n **Information** \n \n :globe_with_meridians: **»|** IP: mine.rip \n :shopping_cart: **»|** Store: store.mine.rip \n :microphone: **»|** TS: ts.mine.rip \n :bird: **»|** Twitter: twitter.com/theminerip`)
         .setFooter(member.guild.name, member.guild
             .iconURL({ dynamic: true })));
 }
