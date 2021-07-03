@@ -2,37 +2,58 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="72088669-9e4d-4a91-98d3-872937dea58e" name="Default Changelist" comment="">
-      <change afterPath="$PROJECT_DIR$/commands/administrator/poll.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/commands/general/cool.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/commands/general/deep.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/commands/general/gay.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/commands/general/howthiccis.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/commands/general/8ball.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/general/8ball.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/commands/general/botinfo.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/general/botinfo.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/commands/general/dev.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/general/dev.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/commands/general/help.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/general/help.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/commands/general/information.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/general/information.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/commands/general/leaderboard.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/general/leaderboard.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/commands/general/profile.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/general/profile.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/commands/general/rank.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/general/rank.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/commands/general/search.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/general/search.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/commands/general/server.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/general/server.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/commands/general/serverinfo.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/general/serverinfo.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/commands/general/test.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/general/test.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/commands/giveaway/gcreate.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/giveaway/gcreate.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/commands/moderation/ban.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/moderation/ban.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/commands/moderation/kick.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/moderation/kick.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/commands/moderation/mute.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/moderation/mute.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/commands/moderation/purge.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/moderation/purge.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/commands/moderation/report.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/moderation/report.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/commands/moderation/warn.js" beforeDir="false" afterPath="$PROJECT_DIR$/commands/moderation/warn.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/config.js" beforeDir="false" afterPath="$PROJECT_DIR$/config.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/config.json" beforeDir="false" afterPath="$PROJECT_DIR$/config.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/events/message.js" beforeDir="false" afterPath="$PROJECT_DIR$/events/message.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/events/ready.js" beforeDir="false" afterPath="$PROJECT_DIR$/events/ready.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server.js" beforeDir="false" afterPath="$PROJECT_DIR$/server.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/settings.json" beforeDir="false" afterPath="$PROJECT_DIR$/settings.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/.idea/MineRIPBot.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/.idea/discord.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/administrator/announce.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/administrator/changelog.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/administrator/eval.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/administrator/reload.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/general/8ball.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/general/dev.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/general/help.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/general/information.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/general/leaderboard.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/general/ping.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/general/rank.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/general/search.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/general/server.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/general/serverinfo.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/general/suggest.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/general/test.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/giveaway/gend.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/giveaway/greroll.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/giveaway/gstart.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/moderation/ban.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/moderation/kick.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/moderation/mute.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/moderation/purge.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/moderation/report.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/moderation/snipe.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/moderation/warn.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/commands/moderation/warnings.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/config.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/config.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/events/message.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/events/messageDelete.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/events/ready.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/giveaways.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/img/background.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/json.sqlite" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/main.db" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/package-lock.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/server.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/settings.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/shrinkwrap.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/structures/command.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/structures/event.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/structures/functions.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/tickets.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.MineRIPBotOLD/tickets.json" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -95,16 +116,5 @@
       </map>
     </option>
     <option name="oldMeFiltersMigrated" value="true" />
-  </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <line-breakpoint enabled="true" type="javascript">
-          <url>file://$PROJECT_DIR$/commands/general/cool.js</url>
-          <line>16</line>
-          <option name="timeStamp" value="1" />
-        </line-breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
   </component>
 </project>
