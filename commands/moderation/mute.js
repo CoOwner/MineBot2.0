@@ -2,13 +2,13 @@
  const ms = require("ms")
 const { stripIndents } = require("common-tags");
 module.exports.run = async (client, message, args) => {
-  const channel = client.channels.cache.get('839327138691416126');
+  const channel = client.channels.cache.get('861061219539353600');
   const member = message.mentions.members.first() || message.guild.members.cache.get(args[0]);
   // const reason = args.slice(2).join("  ")
   if(!member) {
     return message.channel.send(":x: Please enter mention/id of a user to mute.")
   }
-var muterole = message.guild.roles.cache.get('830778666140827668');
+var muterole = message.guild.roles.cache.get('845009907412500500');
 if(!muterole) return message.channel.send(":x: There is no mute role in this server.")
   
   var mutetime = args[1]

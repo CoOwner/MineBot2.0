@@ -69,6 +69,7 @@ let then = db.connect().then(() => {
             const embed = new Discord.MessageEmbed().setTitle(`${messages.Embeds.Success}`).setDescription(content).setThumbnail(message.guild.iconURL()).setColor(Colors.green)
             return message.channel.send({ embed: embed })
         }
+        
         // Gay Ass Filter
     client.on('message', async message => {
         if (message.channel.type === 'dm' || message.author.bot) return;
@@ -100,7 +101,16 @@ let then = db.connect().then(() => {
         }
     });
 
-
+    client.on('guildMemberAdd', member => {
+        console.log('User ' + member.user.username + ' has joined the server!')
+        var role = member.guild.roles.cache.find(role => role.name === '✘ Member');
+        member.addRole(role)
+      });
+      client.on('guildMemberAdd', member => {
+        console.log('User ' + member.user.username + ' has joined the server!')
+        var role = member.guild.roles.cache.find(role => role.name === 'Default');
+        member.addRole(role)
+      });
     //new code starts here
     //////////////////////
     /// logs system //////

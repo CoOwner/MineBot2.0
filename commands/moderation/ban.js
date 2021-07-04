@@ -1,7 +1,7 @@
  const Discord = require("discord.js")
 const { stripIndents } = require("common-tags");
 module.exports.run = async (client, message, args) => {
-  const channel = client.channels.cache.get('839327138691416126');
+  const channel = client.channels.cache.get('861061219539353600');
   const member = message.mentions.members.first() || message.guild.members.cache.get(args[0]);
   const reason = args.slice(1).join("  ")
   if(!member) {

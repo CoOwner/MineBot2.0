@@ -2,7 +2,7 @@
  const ms = require("ms")
 const { stripIndents } = require("common-tags");
 module.exports.run = async (client, message, args) => {
-  const channel = client.channels.cache.get('839327138691416126');
+  const channel = client.channels.cache.get('861061219539353600');
 const amount = args.join(' '); // Amount of messages which should be deleted
 
 if (!amount) return message.reply(':x: You haven\'t given an amount of messages which should be deleted!'); // Checks if the `amount` parameter is given
