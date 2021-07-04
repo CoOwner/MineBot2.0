@@ -1,13 +1,14 @@
  const Discord = require("discord.js")
 const { stripIndents } = require("common-tags");
 const { prefix } = require("../../config");
+const c = require('../../settings.json');
 
 module.exports.run = async (client, message, args) => {
  if(args[0] && client.commands.has(args[0])) {
 const cmd = client.commands.get(args[0])  
 const cmdhelp = new Discord.MessageEmbed()
 .setAuthor(`HELP | ${cmd.help.name}`, client.user.displayAvatarURL())
-.setColor(`#1b2b41`)
+.setColor(`${c.embedColor}`)
 .addField("Name:", `\`${cmd.help.name}\``)
 .addField("Description", `${cmd.help.description}`)
 .addField("Aliases", cmd.help.aliases || `No Aliases`)
@@ -18,9 +19,9 @@ return message.channel.send(cmdhelp);
 
 var embed = new Discord.MessageEmbed()
 .setAuthor(`HELP | ${client.user.username}`, client.user.displayAvatarURL())
-.setColor(`#1b2b41`)
+.setColor(`${c.embedColor}`)
 .setDescription(client.commands.map(cmd => `\`${cmd.help.name}\``).join(" › "))
-.setFooter(`${client.prefix}help <name> - Azurite`)
+.setFooter(`${client.prefix}help <name> - MineRIP`)
 return message.channel.send({embed})
 
 }

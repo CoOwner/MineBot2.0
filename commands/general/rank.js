@@ -6,7 +6,7 @@ module.exports.run = async (client, message, args) => {
   const member = message.mentions.members.first() || message.guild.members.cache.get(args[0]) || message.member;
   
   const data = await client.db.get(`level-${message.guild.id}-${member.id}`);
-  if(!data) return message.channel.send("<:error:838890846085447681> **ERROR!** This person doesn't have any data yet.");
+  if(!data) return message.channel.send(":x: **ERROR!** This person doesn't have any data yet.");
   
   const canvas = createCanvas(1000, 333);
   const ctx = canvas.getContext("2d");

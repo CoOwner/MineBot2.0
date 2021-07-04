@@ -3,13 +3,13 @@ const d = require('discord.js');
 const { stripIndents } = require("common-tags");
 const { readdirSync } = require("fs");
 const { prefix } = require("../../config");
-
+const c = require('../../settings.json');
 exports.run = (client, message, args, level) => {// eslint-disable-line no-unused-vars
   message.delete();
   const embed = new Discord.MessageEmbed()
-  .setColor(`#1b2b41`)
+  .setColor(`${c.embedColor}`)
   .addField('Location', message.guild.region, true)
-  .addField('Server Name', `AzuriteNetwork`, true)
+  .addField('Server Name', message.guild.name, true)
   .addField('Created', message.guild.createdAt.toLocaleString(), true)
   .addField('Roles', message.guild.roles.size, true)
   .setTimestamp()

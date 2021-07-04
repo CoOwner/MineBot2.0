@@ -3,19 +3,19 @@ const d = require('discord.js');
 const { stripIndents } = require("common-tags");
 const { readdirSync } = require("fs");
 const { prefix } = require("../../config");
-
+const c = require('../../settings.json');
 exports.run = async (client, message, args) => {
     const embed = new d.MessageEmbed();
-    embed.setColor(`#1b2b41`)
+    embed.setColor(`${c.embedColor}`)
     embed.setTitle(`Server`)
-    embed.setDescription(`IP: *azurite.cc**\nStatus: Whitelisted`)
+    embed.setDescription(`IP: *mine.rip**\nStatus: Whitelisted`)
     message.channel.send({embed})
 };
 
 
 module.exports.help = {
   name: "ip",
-  description: "PvPBar Server Info",
+  description: "MineRIP Server Info",
   aliases: ["server", "connect", "address"],
   category: "general"
 }

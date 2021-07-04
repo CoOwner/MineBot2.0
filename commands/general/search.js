@@ -1,17 +1,17 @@
 const { MessageEmbed } = require("discord.js")
 const functions = require("../../structures/functions")
-
+const c = require('../../settings.json');
 
 module.exports.run = (client, message, args) => {
-  if(!args[0] || !args[1]) return message.reply("<:error:838890846085447681> Please provide a keyword and a page number.")
+  if(!args[0] || !args[1]) return message.reply(":X: Please provide a keyword and a page number.")
   const page = functions.pages(message.guild.members.cache.filter(m => m.user.username.toLowerCase().includes(args[0].toLowerCase())).map(m => m.user.tag), 5, args[1]);
-  if(!page) return message.channel.send("<:error:838890846085447681> No page with this keyword found!")
+  if(!page) return message.channel.send(":X: No page with this keyword found!")
   
   
   return message.channel.send(new MessageEmbed()
 .setAuthor(`Results for ${args[1]}`, message.guild.iconURL())
                               .setDescription(page.join("\n"))
-          .setColor(`#1b2b41`)
+          .setColor(`${c.embedColor}`)
 
   )
 }

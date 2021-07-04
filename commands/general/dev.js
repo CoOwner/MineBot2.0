@@ -3,12 +3,12 @@ const d = require('discord.js');
 const { stripIndents } = require("common-tags");
 const { readdirSync } = require("fs");
 const { prefix } = require("../../config");
-
+const c = require('../../settings.json');
 exports.run = async (client, message, args) => {
     const embed = new d.MessageEmbed();
-    embed.setColor(`#1b2b41`)
+    embed.setColor(`${c.embedColor}`)
     embed.setTitle(`Server Robot`)
-    embed.setDescription(`This server is running **Cesium v1.0**
+    embed.setDescription(`This server is running **Cesium v2.0**
 
 Developed by **Bunni**
 `)

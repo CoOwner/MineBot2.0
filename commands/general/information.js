@@ -2,9 +2,9 @@ const d = require('discord.js')
 let settings = require('../../settings.json')
 exports.run = async (client, message, args) => {
     const embed = new d.MessageEmbed();
-    embed.setDescription(`Welcome to Azurite Network! We are a small PotPvP Network based in the NA and EU Region.
+    embed.setDescription(`Welcome to MineRIP Network! We are a small SoupPvP Network based in the NA and EU Region.
 
-**Address** - The server address for the test network is Azurite.cc`)
+**Address** - The server address for the test network is mine.rip`)
     message.channel.send({embed})
 };
 module.exports.help = {

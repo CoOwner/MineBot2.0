@@ -1,4 +1,5 @@
 const Discord = require("discord.js")
+const c = require('../../settings.json');
 module.exports.run = (client, message, args) => {
         const user = message.author;
         const taggedUser = message.mentions.users.first();
@@ -7,7 +8,7 @@ module.exports.run = (client, message, args) => {
         if(taggedUser) {
             let argsEmbed = new Discord.MessageEmbed()
                 .setTitle("Gayrate Machine")
-                .setColor("#FF69B4")
+                .setColor(`"#FF69B4"`)
                 .setDescription(`${taggedUser.username} is \`${gayrater}%\` gay! 🏳️‍🌈`)
                 .setFooter(message.client.user.username, message.client.user.avatarURL())
             message.channel.send(argsEmbed).catch(e => {

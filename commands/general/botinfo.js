@@ -1,6 +1,7 @@
 const Discord = require("discord.js")
 const { sencolor, version, owners, developers } = require("../../config.js")
 const moment = require("moment")
+const c = require('../../settings.json');
 module.exports.run = (client, message, args) => {
     require("moment-duration-format");
     const duration = moment.duration(client.uptime).format(" D [days], H [hrs], m [mins], s [secs]");
@@ -14,7 +15,7 @@ module.exports.run = (client, message, args) => {
     //code starts here
     var embed = new Discord.MessageEmbed()
         .setAuthor("Bot Information", client.user.displayAvatarURL())
-        .setColor(`#1b2b41`)
+        .setColor(`${c.embedColor}`)
         .setThumbnail(client.user.displayAvatarURL())
         .addField(`\:rotating_light: Uptime`, `Cesium has been spinning for ${duration}.`, true)
         //.addField("\:crossed_swords: Stats", "Number of times peopleran my commands: <number of commands ran> commands have been executed, as well as <how many were custom commands> custom commands")
