@@ -1,48 +1,47 @@
 {
 	"Information": "This is the main configuration file.",
 	"prefix": ";",
-	"footer": "Azurite",
-	"modRoleID": "850873875230097418",
-	"adminRoleID": "850873864988393502",
-	"ownerID": "665059361747501057",
+	"footer": "MineRIP",
+	"modRoleID": "839293062793789471",
+	"adminRoleID": "839293059011444747",
+	"ownerID": "465613771943968768",
 	"adminID": "777653679506980875",
-	"embedColor": "#1b2b41",
-	"botName": "Azurite | Network",
-	"serverName": "Azurite - Coming Soon",
+	"embedColor": "#ff8c00",
+	"botName": "MineRIP | Network",
+	"serverName": "MineRIP Network",
 	"serverStatus": "Development",
-	"serverAddress": "azurite.cc",
-    "memberId": "850873897419276328",
-	"serverIcon": "https://cdn.discordapp.com/attachments/839045234012323891/850531526210879548/azuritelogo.png",
+	"serverAddress": "mine.rip",
+    "memberId": "839293081546915891",
+	"serverIcon": "https://cdn.discordapp.com/icons/438751359307612173/ab3fc5406a2785e49ad6e0122aff09d8.png",
 	"Giveaway": {
 		"hostedBy": true,
 		"everyoneMention": true
 	  },
 	"TicketsConfig": {
 		"TicketChannel": [
-		  "833848923327037470",
-		  "838270504032534529"
+		  "861050716613378098",
+		  "839335862243950602"
 		],
 		"Questions": [
 		  "Please describe to us how we can help you."
 		]
 	  },
 	  "database": {
-        "host": "bqodwjrd7cpqunc-mongodb.services.clever-cloud.com",
+        "host": "brrth799oqqdk5k-mongodb.services.clever-cloud.com",
         "port": 27017,
-        "database": "bqodwjrd7cpqunc",
+        "database": "brrth799oqqdk5k",
         "auth": {
             "enabled": true,
-            "username": "uxlndsmeo1ig86ikvdyf",
-            "password": "VtblH95rc9221VFwWPdb",
-            "adminDatabase": "admin"
+            "username": "uao0jbjeyfesjpbcau1a",
+            "password": "ybIhh0DxSeidJBtiq8yF",
+            "adminDatabase": "brrth799oqqdk5k"
             }
       
       },
 	  "Guild": {
-        "Roles": ["850873864988393502"],
-        "Logs": "850873908126154780",
+        "Roles": ["839293062793789471"],
+        "Logs": "839327138691416126",
         "SuggestChannel": "suggestions",
         "SuggestAddminChannel": "suggestions-admin"
     }
 }
-

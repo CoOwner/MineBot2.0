@@ -54,7 +54,7 @@ let then = db.connect().then(() => {
     if (Database.database.auth.enabled) str = str.replace("%username_password%", Database.database.auth.username + ":" + Database.database.auth.password);
     else { str = str.replace("%username_password%", "") }
 
-    mongoose.connect("mongodb://MineRIP:k8xrDycC4TGcX7RuxGKJXEa3q8xZFJsvmAtWXUXC5PvqmTnwF6PRZLHAPLfcuFa@172.17.0.1:27017/Bot", { useNewUrlParser: true, useUnifiedTopology: true });
+    mongoose.connect("mongodb://uao0jbjeyfesjpbcau1a:uao0jbjeyfesjpbcau1a@brrth799oqqdk5k-mongodb.services.clever-cloud.com:27017/brrth799oqqdk5k", { useNewUrlParser: true, useUnifiedTopology: true });
     console.log("Successfully Connect to MongoDB")
         ////////////////////////
         /// embed systems //////
